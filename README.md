@@ -1,5 +1,11 @@
 # K5 · L3 · Track 1 · Day26 · AI Adoption & Change Management
 
+> **Bài nộp nhóm DAT** · Tình huống: chatbot CSKH (GPT-4o tích hợp qua vendor) tại Công ty A, đã ẩn danh · Quyết định: **SỬA**, đề xuất có điều kiện
+>
+> - [Dashboard Hành Động v2](report/dashboard-v2.md)
+> - [Memo quyết định](report/decision-memo.md)
+> - [TEAM.md](TEAM.md)
+
 **Bài nhóm · 120 phút · mỗi nhóm nộp đúng một repo chung.** Nhóm trưởng fork repo đề bài và nộp link fork của nhóm. Thành viên không tạo repo nộp riêng. Tệp [TEAM.md](TEAM.md) ở thư mục gốc là bắt buộc và phải có đầy đủ danh sách thành viên.
 
 ## Bài tập
