@@ -5,6 +5,8 @@
 > - [Dashboard Hành Động v2](report/dashboard-v2.md)
 > - [Memo quyết định](report/decision-memo.md)
 > - [TEAM.md](TEAM.md)
+>
+> **Ghi chú nộp muộn:** Em xin phép báo bài được hoàn thành sau hạn 23:59 ngày 12/12/2026. Trong hai ngày vừa qua, buổi sáng em đi thi cuối kỳ ở trường Đại học Kinh tế Quốc dân (NEU), lại bị ốm do thời tiết thay đổi, nên em làm bài sau. Các tệp `report/dashboard-v2.md`, `report/decision-memo.md`, `TEAM.md` và phần link trong README được đẩy lên lúc 01:16 ngày 13/12/2026 (commit `7a16bb4`). Em mong các anh thông cảm và bỏ qua cho em. Em cảm ơn ạ.
 
 **Bài nhóm · 120 phút · mỗi nhóm nộp đúng một repo chung.** Nhóm trưởng fork repo đề bài và nộp link fork của nhóm. Thành viên không tạo repo nộp riêng. Tệp [TEAM.md](TEAM.md) ở thư mục gốc là bắt buộc và phải có đầy đủ danh sách thành viên.
 
